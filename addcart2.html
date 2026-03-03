@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GD</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Jost:ital,wght@0,100..900;1,100..900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/b236fb9e83.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  
+  <section id="header">
+    <nav id="navbar-container"> <!-- Kontainer untuk logo dan daftar navigasi -->
+      <a href="#"><img src="img/gd.png" class="logo" alt="Logo"></a> <!-- Logo -->
+      <ul id="navbar"> <!-- Daftar navigasi -->
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="active" href="addcart2.html"><i class="fa fa-shopping-bag" aria-hidden="true"></i> <span id="cart-item-count">0</span></a></li>
+      </ul>
+      
+    </nav>
+
+    
+  </section>
+  <section id="procart" class="section-p1">
+    <div class="container">
+      <div class="product">
+        <h2 class="product-name">Matrees</h2>
+        <img class="product-image" src="img/f5.jpg" width="200px" alt="Product Image">
+        <p class="product-price">$120.00</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Sofa Melati', 120, 'img/f5.jpg')">Add to cart</button>
+      </div>
+      <div id="root"></div>
+      <div class="sidebar">
+        <div class="head"><p>My Cart</p></div>
+        <div id="cart">
+          <span id="cart-items"></span>
+          <ul id="itemList"></ul>
+        </div>
+        <div id="cartItem">Your Cart is empty</div>
+        <div id="foot">
+          <h3>Total</h3>
+          <span id="cart-total"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+<footer class="section-p1">
+  <div class="logo">
+    <img src="img/logo.png " width="50px">
+  </div>
+  <div class="col">
+    
+    <h4>Contact</h4>
+    <p></p>Address : 562 Indonesia, Papua, Jayapura
+    <p></p>Phone:(+62) 821 992 934
+    <p></p>Hours10:00 - 18.00, Mon - Sat
+    <div class="follow">
+      <h4>Follow us</h4>
+      <div class="icon">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-pinterest"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="col">
+    <h4>About</h4>
+    <a href="#">About us</a>
+    <a href="#">Delivery Information</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms & Conditions</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div class="col">
+    <h4>My Account</h4>
+    <a href="#">Sign In</a>
+    <a href="#">View Cart</a>
+    <a href="#">My Wishlist</a>
+    <a href="#">Track My Order</a>
+    <a href="#">Help</a>
+  </div>
+
+  <div class="col-install">
+    <h4>Install App</h4>
+    <p>From App Store or Goole Play</p>
+    <div class="row">
+      <img src="img/install up.jpg " width="200px" alt="">
+    </div>
+    <p>Secured Payment Gateways</p>
+    <img src="img/paygatway.jpg" width="200px" alt="">
+  </div>
+  
+  <div class="copy">
+    <p></p>&COPY; 2024 Our Website "Vintage Mabel Luxcury"
+  </div>
+</footer>
+
+<script>
+</html>
